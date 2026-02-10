@@ -1,0 +1,180 @@
+*{
+    padding: 0;
+    margin: 0;
+}
+
+.container{
+    width: 75%;
+    margin: auto;
+}
+
+.top_table{
+    border-collapse: collapse;
+    margin-top: 15px;
+}
+
+.top_table th{
+    background-color: black;
+    color: white;
+    width: 200px;
+}
+
+.top_table th ,td{
+    padding: 20px 0px;
+    border-bottom: 1px solid black;
+    text-align: left;
+}
+
+/* mid_box */
+
+.mid_box{
+    text-align: center;
+    margin: 25px;
+}
+
+/* bottom2_table */
+.bottom2-table {
+    border-collapse: collapse;
+    
+}
+.bottom2-table th{
+    background-color: green;
+    color: white;
+    width: 200px;
+    padding: 15px;
+}
+
+
+.bottom2-table  th ,td{
+    text-align: center;
+}
+
+.bottom2-table td button{
+    padding: 7px;
+    border-radius: 15px;
+    width: 90px;
+}
+
+
+/* btn */
+.btn{
+    width: 235px;
+    margin: auto;
+    background-color: green;
+    padding: 12px;
+    border-radius: 21px;
+    margin-top: 40px;
+    border: none;
+    margin-left: 269px;
+    color: white;
+    font-size: 17px;
+}
+
+
+/* footer */
+.footer{
+    background-color: black;
+    color: white;
+    margin-top: 40px;
+    text-align: center;
+    padding: 15px;
+}
+
+
+
+
+/* ---------------- Media Queries ---------------- */
+
+/* Large screens ≤992px */
+@media (max-width: 992px) {
+    .container {
+        width: 90%;
+    }
+
+    .top_table th, 
+    .top_table td {
+        padding: 15px 10px;
+    }
+
+    .bottom2-table th,
+    .bottom2-table td {
+        padding: 10px 5px;
+    }
+
+    .btn {
+        width: 200px;
+        margin-left: auto;
+        margin-right: auto;
+        font-size: 16px;
+    }
+}
+
+/* Tablets ≤768px */
+@media (max-width: 768px) {
+    .container {
+        width: 95%;
+    }
+
+    .top_table, .bottom2-table {
+        display: block;
+        overflow-x: auto;
+        white-space: nowrap;
+    }
+
+    .top_table th,
+    .top_table td,
+    .bottom2-table th,
+    .bottom2-table td {
+        padding: 10px 5px;
+        font-size: 14px;
+    }
+
+    .top_banner h1 {
+        font-size: 24px;
+    }
+
+    .mid_box h2 {
+        font-size: 20px;
+    }
+
+    .btn {
+        width: 180px;
+        font-size: 15px;
+    }
+}
+
+/* Mobile ≤576px */
+@media (max-width: 576px) {
+    .top_banner h1 {
+        font-size: 20px;
+        text-align: center;
+    }
+
+    .top_banner p {
+        font-size: 14px;
+        text-align: center;
+    }
+
+    .top_table,
+    .bottom2-table {
+        font-size: 12px;
+    }
+
+    .btn {
+        width: 150px;
+        font-size: 14px;
+        padding: 10px;
+        margin-left: auto;
+        margin-right: auto;
+        display: block;
+    }
+
+    .mid_box h2 {
+        font-size: 18px;
+    }
+
+    .mid_box p {
+        font-size: 14px;
+    }
+}
+
